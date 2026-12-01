@@ -59,7 +59,7 @@ local function court_tab_selected(panel)
         last_court_tab_state = state
         debug_log("Morathi's Court tab state: "..state)
     end
-    return string.find(state, "selected", 1, true) ~= nil
+    return string.find(state, "selected") ~= nil
 end
 
 local function release()

@@ -1,0 +1,17 @@
+key	text	tooltip
+#Loc;1;text/db/corvus_dark_convent_skills.loc		
+character_skills_localised_name_corv_skill_dark_convent_dominion_of_the_winds	Dominion of the Winds	false
+character_skills_localised_description_corv_skill_dark_convent_dominion_of_the_winds	At the convent in Ghrond, only those who bend the Winds wholly to their will survive their training.	false
+character_skills_localised_name_corv_skill_dark_convent_wards_of_the_hag_queen	Wards of the Hag Queen	false
+character_skills_localised_description_corv_skill_dark_convent_wards_of_the_hag_queen	Morathi teaches her favoured daughters to turn aside the spells of their foes, and to starve the Winds that feed them.	false
+character_skills_localised_name_corv_skill_dark_convent_hatred_of_the_asur	Hatred of the Asur	false
+character_skills_localised_description_corv_skill_dark_convent_hatred_of_the_asur	Raised on tales of Ulthuan's betrayal, she has learned to sense and spurn the sorceries of the self-proclaimed forces of Order.	false
+character_skills_localised_name_corv_skill_dark_convent_secrets_of_ghrond	Secrets of Ghrond	false
+character_skills_localised_description_corv_skill_dark_convent_secrets_of_ghrond	From the towers of Ghrond she reads the omens of the northern skies; power, and the relics that carry it, find their way to her.	false
+character_skills_localised_name_corv_skill_dark_convent_cold_discipline	Cold Discipline	false
+character_skills_localised_description_corv_skill_dark_convent_cold_discipline	Druchii sorceresses are taught to master their hungers, lest the Winds master them instead.	false
+character_skills_localised_name_corv_skill_dark_convent_novice_of_ghrond	Novice of Ghrond	false
+character_skills_localised_description_corv_skill_dark_convent_novice_of_ghrond	Every sorceress of Naggaroth is sent to the convent at Ghrond, where only the cruellest and most gifted survive.	false
+character_skills_localised_name_corv_skill_dark_convent_spite_made_craft	Spite Made Craft	false
+character_skills_localised_description_corv_skill_dark_convent_spite_made_craft	She spends no more power than her enemies' suffering requires.	false
+effects_description_corv_effect_force_stat_ward_save_vs_order	Ward save: %+n% when fighting against the forces of Order	false

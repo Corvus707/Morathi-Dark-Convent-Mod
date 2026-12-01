@@ -1,0 +1,9 @@
+image_path	key	localised_description	localised_name	unlocked_at_rank	is_background_skill	is_female_only_background_skill	is_male_only_background_skill	background_weighting	influence_cost
+#character_skills_tables;5;db/character_skills_tables/corvus_dark_convent_skills									
+character_cooldown.png	corv_skill_dark_convent_dominion_of_the_winds	At the convent in Ghrond, only those who bend the Winds wholly to their will survive their training.	Dominion of the Winds	0	false	false	false	0.0000	0
+character_barrier.png	corv_skill_dark_convent_wards_of_the_hag_queen	Morathi teaches her favoured daughters to turn aside the spells of their foes, and to starve the Winds that feed them.	Wards of the Hag Queen	0	false	false	false	0.0000	0
+character_ward_save.png	corv_skill_dark_convent_hatred_of_the_asur	Raised on tales of Ulthuan's betrayal, she has learned to sense and spurn the sorceries of the self-proclaimed forces of Order.	Hatred of the Asur	0	false	false	false	0.0000	0
+spell_mastery.png	corv_skill_dark_convent_secrets_of_ghrond	From the towers of Ghrond she reads the omens of the northern skies; power, and the relics that carry it, find their way to her.	Secrets of Ghrond	0	false	false	false	0.0000	0
+battle_magic.png	corv_skill_dark_convent_cold_discipline	Druchii sorceresses are taught to master their hungers, lest the Winds master them instead.	Cold Discipline	0	false	false	false	0.0000	0
+character_cooldown.png	corv_skill_dark_convent_novice_of_ghrond	Every sorceress of Naggaroth is sent to the convent at Ghrond, where only the cruellest and most gifted survive.	Novice of Ghrond	0	false	false	false	0.0000	0
+character_magic.png	corv_skill_dark_convent_spite_made_craft	She spends no more power than her enemies' suffering requires.	Spite Made Craft	0	false	false	false	0.0000	0

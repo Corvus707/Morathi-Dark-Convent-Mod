@@ -1,0 +1,6 @@
+campaign_key	faction_key	image_path	level	skill_key	subculture_key	unlocked_at_rank
+#character_skill_level_details_tables;1;db/character_skill_level_details_tables/corvus_dark_convent_skills						
+		x	1	corv_skill_dark_convent_dominion_of_the_winds		13
+		x	1	corv_skill_dark_convent_cold_discipline		9
+		x	1	corv_skill_dark_convent_novice_of_ghrond		19
+		x	1	corv_skill_dark_convent_spite_made_craft		24

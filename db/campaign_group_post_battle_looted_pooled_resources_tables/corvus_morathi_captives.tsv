@@ -1,3 +1,0 @@
-base_multiplier	campaign_group	exponent	exponent_multiplier	maximum	minimum	resource_factor	base_amount	scope
-#campaign_group_post_battle_looted_pooled_resources_tables;0;db/campaign_group_post_battle_looted_pooled_resources_tables/corvus_morathi_captives								
-0.0050	corv_morathi_post_battle_devotees	1.0000	0.0001	250	0	corv_devotees_factor_battles	0	FACTION

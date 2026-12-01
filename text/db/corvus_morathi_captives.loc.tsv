@@ -1,6 +1,4 @@
 key	text	tooltip
 #Loc;1;text/db/corvus_morathi_captives.loc		
-pooled_resource_factors_display_name_positive_corv_devotees_factor_battles	Battles	false
-pooled_resource_factors_display_name_negative_corv_devotees_factor_battles	Battles	false
 campaign_post_battle_captive_options_onscreen_name_1990000704	Initiate Captives	false
 campaign_post_battle_captive_options_description_1990000704	Let the captives taste the pleasures of the Cult. Those who survive the initiation join Morathi's devotees.	false
