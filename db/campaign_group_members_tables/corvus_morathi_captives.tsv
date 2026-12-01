@@ -1,0 +1,4 @@
+group	id	priority
+#campaign_group_members_tables;1;db/campaign_group_members_tables/corvus_morathi_captives		
+corv_morathi_post_battle_devotees	corv_morathi_post_battle_devotees	0.0000
+corv_morathi_captive_options	corv_morathi_captive_options	2.0000

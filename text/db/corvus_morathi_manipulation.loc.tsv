@@ -1,0 +1,8 @@
+key	text	tooltip
+#Loc;1;text/db/corvus_morathi_manipulation.loc		
+pooled_resources_display_name_morathi_manipulation	Manipulation	false
+pooled_resources_description_morathi_manipulation	Morathi binds kings, generals and priests with whispered promises, debts and secrets. Spend [[img:icon_manipulation]][[/img]]Manipulation on the rituals of the Cult of Pleasure. Gain it from her cults, from Diplomats trained in the Dark Convent and from her technologies. Technologies and the Vault of Whispers raise how much she can hold.	false
+pooled_resource_factors_display_name_positive_morathi_manipulation_covens_positive	Cults	false
+pooled_resource_factors_display_name_positive_morathi_manipulation_web_of_power	Rituals	false
+pooled_resource_factors_display_name_negative_morathi_manipulation_covens_positive	Cults	false
+pooled_resource_factors_display_name_negative_morathi_manipulation_web_of_power	Rituals	false

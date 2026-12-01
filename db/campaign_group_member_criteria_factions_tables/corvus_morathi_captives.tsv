@@ -1,0 +1,4 @@
+faction	member	context
+#campaign_group_member_criteria_factions_tables;1;db/campaign_group_member_criteria_factions_tables/corvus_morathi_captives		
+wh2_main_def_cult_of_pleasure	corv_morathi_post_battle_devotees	ACTOR
+wh2_main_def_cult_of_pleasure	corv_morathi_captive_options	ORIGINATOR

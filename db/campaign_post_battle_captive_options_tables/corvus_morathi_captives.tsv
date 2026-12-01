@@ -1,0 +1,3 @@
+id	sort_priority	captive_outcome	campaign_group	effect_bundle	effect_bundle_turns	icon_path	resource_transaction	capturing_force_resource_transaction	men_per_force_resource_transaction	men_per_faction_resource_transaction	men_per_faction_resource_transaction_cap	men_per_force_resource_transaction_cap	audio_override
+#campaign_post_battle_captive_options_tables;6;db/campaign_post_battle_captive_options_tables/corvus_morathi_captives													
+1990000704	3	enslave_slaves_only	corv_morathi_captive_options		1	wh3_main_sla_entice.png	corv_morathi_captives_devotees		0	5	0	0	

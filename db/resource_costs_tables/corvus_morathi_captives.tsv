@@ -1,0 +1,3 @@
+id	treasury_cost	expenditure_type	income_type	expenditure_type_when_regular	income_type_when_regular
+#resource_costs_tables;0;db/resource_costs_tables/corvus_morathi_captives					
+corv_morathi_captives_devotees	0	DISASTER	SUBJUGATION	ARMY_UPKEEP	BACKGROUND_INCOME
